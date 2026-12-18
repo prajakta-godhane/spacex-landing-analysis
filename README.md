@@ -45,19 +45,17 @@ The dashboard recomputes the cross-validation results when it starts. The notebo
 
 ## Dashboard screenshots
 
-These screenshots document the earlier dashboard view supplied with the project. That view compares six models on the 56-launch local dataset and selects Logistic Regression by mean F1. The current standalone analysis uses the 90-row published course export and selects Random Forest; the figures above are kept as historical UI screenshots and should not be read as current model results.
+### Launch-site success and payload outcomes
+![Launch-site success and payload outcomes](screenshots/01-launch-site-success-and-payload-outcomes.png)
 
-### Model comparison dashboard
-![Model comparison dashboard](screenshots/01-model-comparison-dashboard.png)
+### Feature importance
+![Feature importance](screenshots/02-feature-importance.png)
 
-### Model metrics table
-![Model metrics table](screenshots/02-model-metrics-table.png)
+### Model comparison and metrics
+![Model comparison and metrics](screenshots/03-model-comparison-and-metrics.png)
 
-### Selected model confusion matrix
-![Selected model confusion matrix](screenshots/03-selected-model-confusion-matrix.png)
+### Folium launch-site map
+![Folium launch-site map](screenshots/04-folium-launch-site-map.png)
 
-### Launch records dashboard
-![Launch records dashboard](screenshots/04-launch-records-dashboard.png)
-
-### Launch site filter
-![Launch site filter](screenshots/05-launch-site-filter.png)
+### Launch outcomes and payload filter
+![Launch outcomes and payload filter](screenshots/05-outcomes-and-payload-filter.png)
