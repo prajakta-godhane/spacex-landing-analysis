@@ -26,6 +26,9 @@ The model uses payload mass, orbit, launch site, grid fins, reuse, legs, booster
 ## Run it
 
 ```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
 jupyter notebook SpaceX_Landing_Model_Comparison.ipynb
 ```
@@ -33,7 +36,28 @@ jupyter notebook SpaceX_Landing_Model_Comparison.ipynb
 Run the dashboard in a separate terminal:
 
 ```bash
+cd ~/Desktop/SpaceX
+source .venv/bin/activate
 python dashboard.py
 ```
 
 The dashboard recomputes the cross-validation results when it starts. The notebook and dashboard need internet access to refresh the public CSV.
+
+## Dashboard screenshots
+
+These screenshots document the earlier dashboard view supplied with the project. That view compares six models on the 56-launch local dataset and selects Logistic Regression by mean F1. The current standalone analysis uses the 90-row published course export and selects Random Forest; the figures above are kept as historical UI screenshots and should not be read as current model results.
+
+### Model comparison dashboard
+![Model comparison dashboard](screenshots/01-model-comparison-dashboard.png)
+
+### Model metrics table
+![Model metrics table](screenshots/02-model-metrics-table.png)
+
+### Selected model confusion matrix
+![Selected model confusion matrix](screenshots/03-selected-model-confusion-matrix.png)
+
+### Launch records dashboard
+![Launch records dashboard](screenshots/04-launch-records-dashboard.png)
+
+### Launch site filter
+![Launch site filter](screenshots/05-launch-site-filter.png)
